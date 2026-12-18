@@ -2,8 +2,6 @@
 
 Interactive machine learning sandbox for experimenting with regression, clustering, and anomaly detection. Load a dataset, preprocess it, train a model, and explore the results — no code required.
 
-Live: https://ml-lab.maxharrison.xyz
-
 ![Demo GIF](./Demo.gif)
 ---
 
